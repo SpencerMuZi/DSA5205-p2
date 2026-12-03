@@ -2,7 +2,7 @@
 
 **Regularized Market Timing with Transaction Costs: Evidence from Daily SPY Returns**
 
-Members: **Li Chongkai, Zhang Leyao, Zhang Yikai, Ye Tiantian**. The report lists each member's contributions.
+Members: **Member 1, Member 2, Member 3, Member 4**. The report lists each member's contributions.
 
 ## Submission materials
 

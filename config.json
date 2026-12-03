@@ -31,15 +31,15 @@
   "design_date_sgt": "2026-11-09",
   "team_name": "Project2 Teams 33",
   "team_members": [
-    "Li Chongkai",
-    "Zhang Leyao",
-    "Zhang Yikai",
-    "Ye Tiantian"
+    "Member 1",
+    "Member 2",
+    "Member 3",
+    "Member 4"
   ],
   "contributions": {
-    "Li Chongkai": "Research design and economic motivation; data collection, cleaning, and quality checks; feature and label construction; information timing and leakage review.",
-    "Zhang Leyao": "Ridge specification and regularization; training-only standardization and rolling estimation; historical-mean baseline; chronological validation and hyperparameter selection.",
-    "Zhang Yikai": "Trading rules and benchmark implementation; signal-to-position mapping; execution, portfolio accounting, and costs; backtesting, integrity checks, and reproducibility.",
-    "Ye Tiantian": "Out-of-sample prediction and portfolio evaluation; return, risk, and drawdown analysis; benchmark and cost comparisons; empirical figures, interpretation, and conclusions."
+    "Member 1": "Research design and economic motivation; data collection, cleaning, and quality checks; feature and label construction; information timing and leakage review.",
+    "Member 2": "Ridge specification and regularization; training-only standardization and rolling estimation; historical-mean baseline; chronological validation and hyperparameter selection.",
+    "Member 3": "Trading rules and benchmark implementation; signal-to-position mapping; execution, portfolio accounting, and costs; backtesting, integrity checks, and reproducibility.",
+    "Member 4": "Out-of-sample prediction and portfolio evaluation; return, risk, and drawdown analysis; benchmark and cost comparisons; empirical figures, interpretation, and conclusions."
   }
 }
